@@ -1,73 +1,163 @@
-# React + TypeScript + Vite
+# 💸 SplitFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern full-stack expense management platform that simplifies group expense tracking, settlements, and financial insights. Built with **React**, **TypeScript**, and **Supabase**, SplitFlow provides a seamless and responsive experience for managing shared expenses.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+### 🔐 Authentication
+- Secure user authentication with Supabase Auth
+- User profile management
+- Protected routes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 👥 Group Management
+- Create and manage expense groups
+- Invite and organize members
+- Group-wise expense tracking
 
-## Expanding the ESLint configuration
+### 💰 Expense Management
+- Add, edit, and delete expenses
+- Categorize transactions
+- Track balances across groups
+- Settlement calculations
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 📊 Financial Analytics
+- Interactive dashboard
+- Spending trends
+- Category-wise expense analysis
+- Settlement summaries
+- Visual financial insights
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🎨 User Experience
+- Responsive design
+- Modern UI built with React
+- Fast client-side navigation
+- Clean and intuitive interface
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+
+### Backend & Database
+- Supabase
+- PostgreSQL
+
+### Development Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 📂 Project Structure
+
+```text
+splitflow/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── hooks/
+│   ├── lib/
+│   ├── services/
+│   └── utils/
+├── public/
+├── supabase/
+├── package.json
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🚀 Getting Started
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Clone the repository
+
+```bash
+git clone https://github.com/radhika1252409/splitflow.git
 ```
+
+### Navigate to the project
+
+```bash
+cd splitflow
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Configure environment variables
+
+Create a `.env` file and add:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Screenshots
+
+> Screenshots will be added soon.
+
+---
+
+## 🚧 Roadmap
+
+- ✅ User Authentication
+- ✅ Expense Management
+- ✅ Group Management
+- ✅ Financial Analytics Dashboard
+- ⏳ Real-time Collaboration
+- ⏳ Notifications
+- ⏳ Role-Based Access Control
+- ⏳ Activity Timeline
+- ⏳ Export Reports
+- ⏳ Performance Optimization
+
+---
+
+## 📈 Future Enhancements
+
+- Real-time expense synchronization
+- Push notifications
+- Advanced financial reports
+- Multi-currency support
+- Mobile-first optimizations
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and feedback are welcome.
+
+Feel free to fork the repository and submit a pull request.
+
+---
+
+## 👩‍💻 Author
+
+**Radhika Pulupula**
+
+- GitHub: https://github.com/radhika1252409
+- LinkedIn: https://www.linkedin.com/in/radhika-p-9434452b4/
+
+---
+
+⭐ If you found this project useful, consider giving it a star!
